@@ -32,3 +32,39 @@ npm install
 
 # Rodar o servidor
 npm start
+```
+
+Acesse em: http://localhost:3000
+
+O banco de dados (`tasks.db`) é criado automaticamente na primeira execução.
+
+## 🔌 Endpoints da API
+
+| Método | Rota          | Descrição                            |
+|--------|---------------|--------------------------------------|
+| GET    | `/tasks`      | Lista todas as tarefas               |
+| POST   | `/tasks`      | Cria uma nova tarefa (`{ "title" }`) |
+| PATCH  | `/tasks/:id`  | Marca/desmarca como concluída        |
+| DELETE | `/tasks/:id`  | Exclui uma tarefa                    |
+
+## 📁 Estrutura do projeto
+
+```text
+todo-simples/
+├── public/
+│   ├── index.html
+│   ├── style.css
+│   ├── app.js
+│   └── screenshot.png
+├── server.js
+├── package.json
+├── .gitignore
+└── README.md
+```
+
+## 💡 Aprendizados
+
+- Criação de API REST com Express
+- Operações CRUD com SQLite
+- Integração frontend/backend com `fetch`
+- Organização de projeto Node.js
