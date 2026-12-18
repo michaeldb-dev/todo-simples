@@ -2,6 +2,8 @@
 
 Aplicação full-stack de lista de tarefas (To-Do) criada como projeto de estudo para praticar desenvolvimento web de ponta a ponta.
 
+![Screenshot da aplicação](./public/screenshot.png)
+
 ## ✨ Funcionalidades
 
 - Listar tarefas
